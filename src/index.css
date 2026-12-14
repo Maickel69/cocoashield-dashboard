@@ -1,25 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-  --color-brand-primary: #005088;      /* Deep Navy Blue */
-  --color-brand-primary-light: #006bb8;
-  --color-brand-secondary: #11CAA0;    /* Mint Green */
-  --color-brand-secondary-hover: #0fa885;
-  --color-bg-panel: #F8FAFC;           /* Light Canvas */
-  --color-bg-sidebar: #0B192C;         /* Dark Navy Institutional */
-  --color-top-navbar: #FFFFFF;
+  --color-brand-primary: #0D9488;      /* Precision Teal */
+  --color-brand-primary-light: #14B8A6;
+  --color-brand-secondary: #12D19E;    /* Cocoa Emerald */
+  --color-brand-secondary-hover: #0EA87F;
+  --color-bg-panel: #F4F7FA;           /* Clean Soft Canvas */
+  --color-bg-sidebar: #0B1017;         /* Obsidian Sidebar */
+  --color-top-navbar: rgba(255, 255, 255, 0.85);
   
-  --color-critical: #EF4444;           /* Soft Red Alert */
-  --color-warning: #F59E0B;            /* Amber Warning */
-  --color-success: #10B981;            /* Green Success */
-  --color-info: #3B82F6;               /* Blue Info */
+  --color-critical: #EF4444;
+  --color-warning: #F59E0B;
+  --color-success: #10B981;
+  --color-info: #38BDF8;
   
-  --color-text-dark: #0F172A;          /* Slate 900 */
-  --color-text-muted: #64748B;         /* Slate 500 */
-  --color-text-light: #F8FAFC;         /* Slate 50 */
-  --color-border: #E2E8F0;             /* Slate 200 */
+  --color-text-dark: #0F172A;
+  --color-text-muted: #64748B;
+  --color-text-light: #F8FAFC;
+  --color-border: rgba(15, 23, 42, 0.08);
   --color-card-bg: #FFFFFF;
-  --color-card-border: #E2E8F0;
+  --color-card-border: rgba(15, 23, 42, 0.08);
   --color-card-subtle: #F8FAFC;
   --color-table-header: #F1F5F9;
   --color-table-hover: #F8FAFC;
@@ -28,43 +28,43 @@
   --color-modal-bg: #FFFFFF;
   --color-drawer-bg: #FFFFFF;
   
-  --font-family: 'Outfit', sans-serif;
-  --radius-lg: 16px;
+  --font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  --radius-lg: 18px;
   --radius-md: 12px;
   --radius-sm: 8px;
   --radius-full: 9999px;
   
-  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 12px -2px rgba(0, 0, 0, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.03);
-  --shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.08), 0 4px 8px -2px rgba(0, 0, 0, 0.03);
-  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 32px -6px rgba(15, 23, 42, 0.12);
+  --shadow-xl: 0 24px 48px -12px rgba(15, 23, 42, 0.18);
   
   --transition-normal: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --sidebar-width: 260px;
 }
 
 [data-theme="dark"] {
-  --color-bg-panel: #0A0F1D;           /* Deep obsidian */
-  --color-bg-sidebar: #060A14;         /* Midnight navy */
-  --color-top-navbar: #0D1527;         /* Sleek dark header */
+  --color-bg-panel: #090D12;           /* Deep Obsidian */
+  --color-bg-sidebar: #0D131A;         /* Elevated Obsidian Sidebar */
+  --color-top-navbar: rgba(13, 19, 26, 0.82);
   
-  --color-text-dark: #F8FAFC;          /* Crisp white text */
-  --color-text-muted: #94A3B8;         /* Subdued gray */
+  --color-text-dark: #F8FAFC;
+  --color-text-muted: #94A3B8;
   --color-text-light: #FFFFFF;
-  --color-border: rgba(255, 255, 255, 0.09);
-  --color-card-bg: #121C30;            /* Modern dark card */
-  --color-card-border: rgba(255, 255, 255, 0.09);
-  --color-card-subtle: #17233D;
-  --color-table-header: #0F172A;
-  --color-table-hover: rgba(255, 255, 255, 0.04);
-  --color-input-bg: rgba(255, 255, 255, 0.05);
-  --color-input-border: rgba(255, 255, 255, 0.14);
-  --color-modal-bg: #111A2E;
-  --color-drawer-bg: #111A2E;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-card-bg: #131B24;            /* Sleek Tonal Slate */
+  --color-card-border: rgba(255, 255, 255, 0.07);
+  --color-card-subtle: #1A2430;
+  --color-table-header: #101720;
+  --color-table-hover: rgba(255, 255, 255, 0.03);
+  --color-input-bg: rgba(255, 255, 255, 0.04);
+  --color-input-border: rgba(255, 255, 255, 0.11);
+  --color-modal-bg: #131B24;
+  --color-drawer-bg: #131B24;
   
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.55);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.55);
 }
 
 /* Reset & Base */
@@ -257,6 +257,8 @@ button:focus-visible {
 .top-navbar {
   height: 70px;
   background-color: var(--color-top-navbar);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--color-border);
   display: flex;
   align-items: center;
@@ -372,22 +374,22 @@ button:focus-visible {
 .kpi-card-v2 {
   background-color: var(--color-card-bg);
   border: 1px solid var(--color-card-border);
-  border-radius: 16px;
+  border-radius: 18px;
   padding: 22px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 140px;
+  min-height: 138px;
   position: relative;
   overflow: hidden;
-  transition: all 0.25s ease;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .kpi-card-v2:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(17, 202, 160, 0.35);
+  border-color: rgba(18, 209, 158, 0.35);
 }
 
 .kpi-card-v2::before {
@@ -396,8 +398,9 @@ button:focus-visible {
   top: 0;
   left: 0;
   right: 0;
-  height: 3px;
-  background: var(--kpi-gradient, linear-gradient(90deg, #005088, #11CAA0));
+  height: 2px;
+  background: var(--kpi-gradient, linear-gradient(90deg, #12D19E, #38BDF8));
+  opacity: 0.75;
 }
 
 .kpi-card-v2-header {
@@ -462,6 +465,19 @@ button:focus-visible {
 
 @media (max-width: 1080px) {
   .charts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dashboard Bottom Split Zone */
+.dashboard-bottom-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 20px;
+}
+
+@media (max-width: 1080px) {
+  .dashboard-bottom-grid {
     grid-template-columns: 1fr;
   }
 }
